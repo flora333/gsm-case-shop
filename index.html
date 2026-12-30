@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GSM Case Shop | Huse pentru telefoane</title>
+<meta name="description" content="Descoperă huse pentru iPhone, Samsung și Xiaomi la GSM Case Shop.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#202124;background:#fff}
+header{background:#17191e;color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:25px;font-weight:bold;letter-spacing:1px}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{background:#f2f2f2;padding:65px 7%;text-align:center}
+.hero h1{font-size:38px;margin:0 0 15px}
+.hero p{color:#555;font-size:17px}
+.btn{display:inline-block;background:#17191e;color:white;padding:14px 25px;border-radius:5px;text-decoration:none;margin-top:15px}
+main{max-width:1200px;margin:auto;padding:35px 20px}
+h2{text-align:center;margin:15px 0 30px}
+.categories,.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.category,.product{border:1px solid #eee;border-radius:9px;padding:20px;text-align:center}
+.category{background:#fafafa;font-weight:bold}
+.product img{width:100%;height:190px;object-fit:contain;background:#f8f8f8;border-radius:5px}
+.product h3{font-size:16px}
+.price{font-weight:bold;font-size:19px}
+button{background:#17191e;color:white;border:0;padding:12px 18px;border-radius:5px;cursor:pointer}
+.cart{position:relative}
+footer{background:#17191e;color:white;text-align:center;padding:30px;margin-top:50px}
+@media(max-width:600px){.hero h1{font-size:29px}nav a{margin-left:8px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">GSM CASE SHOP</div>
+<nav>
+<a href="#categorii">Categorii</a>
+<a href="#produse">Produse</a>
+<a href="#contact">Contact</a>
+<a href="#cos">Coș (<span id="count">0</span>)</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Huse pentru telefon, pentru orice stil.</h1>
+<p>Descoperă colecția GSM Case Shop pentru iPhone, Samsung și Xiaomi.</p>
+<a class="btn" href="#produse">Descoperă produsele</a>
+</section>
+
+<main>
+<section id="categorii">
+<h2>Categorii de produse</h2>
+<div class="categories">
+<div class="category">Huse iPhone</div>
+<div class="category">Huse Samsung</div>
+<div class="category">Huse Xiaomi</div>
+<div class="category">Huse MagSafe</div>
+</div>
+</section>
+
+<section id="produse">
+<h2>Produse recomandate</h2>
+<div class="products">
+<div class="product">
+<img src="https://placehold.co/300x250?text=Husa+iPhone" alt="Husă iPhone">
+<h3>Husă iPhone – model elegant</h3>
+<p class="price">39,99 lei</p>
+<button onclick="add(1)">Adaugă în coș</button>
+</div>
+<div class="product">
+<img src="https://placehold.co/300x250?text=Husa+Samsung" alt="Husă Samsung">
+<h3>Husă Samsung – protecție</h3>
+<p class="price">34,99 lei</p>
+<button onclick="add(2)">Adaugă în coș</button>
+</div>
+<div class="product">
+<img src="https://placehold.co/300x250?text=Husa+Xiaomi" alt="Husă Xiaomi">
+<h3>Husă Xiaomi – slim</h3>
+<p class="price">29,99 lei</p>
+<button onclick="add(3)">Adaugă în coș</button>
+</div>
+</div>
+</section>
+
+<section id="cos">
+<h2>Coșul meu</h2>
+<p id="cartText">Coșul este gol.</p>
+</section>
+</main>
+
+<footer id="contact">
+<strong>GSM CASE SHOP</strong>
+<p>Huse și accesorii pentru telefon.</p>
+<p>Comenzi online | România și Europa</p>
+<p>© 2026 GSM Case Shop</p>
+</footer>
+
+<script>
+let cart=0;
+function add(id){
+cart++;
+document.getElementById('count').textContent=cart;
+document.getElementById('cartText').textContent='Ai '+cart+' produs(e) în coș.';
+}
+</script>
+</body>
+</html>
